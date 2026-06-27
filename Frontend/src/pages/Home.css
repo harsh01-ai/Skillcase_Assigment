@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    background:#000;
+    font-family:'Poppins',sans-serif;
+}
+
+.home{
+
+    height:100vh;
+    overflow-y:scroll;
+    scroll-snap-type:y mandatory;
+    display:flex;
+    justify-content:center;
+    background:black;
+
+}
+
+.feed{
+
+    width:420px;
+    max-width:100%;
+
+}
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  z-index: 999;
+
+  background: rgba(255,255,255,.15);
+  backdrop-filter: blur(10px);
+
+  color: white;
+
+  border: 1px solid rgba(255,255,255,.3);
+
+  padding: 10px 20px;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.logout-btn:hover {
+  background: white;
+  color: black;
+}

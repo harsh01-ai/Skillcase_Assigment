@@ -1,0 +1,64 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  z-index: 999;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 420px;
+  height: 60vh;
+
+  background: white;
+  border-radius: 20px 20px 0 0;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.comment-list {
+  flex: 1;
+  overflow-y: auto;
+  margin: 15px 0;
+}
+
+.comment {
+  margin-bottom: 15px;
+}
+
+.comment p {
+  margin: 4px 0;
+}
+
+.bottom {
+  display: flex;
+  gap: 10px;
+}
+
+.bottom input {
+  flex: 1;
+  padding: 10px;
+}
+
+.bottom button {
+  padding: 10px 20px;
+}
+
+.close {
+  margin-top: 15px;
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
